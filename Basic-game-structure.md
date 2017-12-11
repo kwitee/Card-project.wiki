@@ -7,10 +7,11 @@ The goal of the game is to survives the longest. Every player starts with 30 hea
 # Beggining of the game
 All players create basic deck. It's the same for every player. The game randomly decides the first player and he gets the first player token. 
 
-# Turn order
+# Game turns
+## Turn order
 The player with the first player token begins his turn and after him plays the player on his left and so on. Every turn phase is played by every player in order. 
 
-# Turn phases
+## Turn phases
 1. Draw phase: all players draw 5 cards and gain starvation. 
 2. Action phase: the player gets one action point and can play action cards from his hand. He can also pay learning to learn cards (add them to his deck). The player can end the phase any time. Some actions costs action points. At the end of the phase, all players reset their action points. 
 3. Encounter phase: if the player was encountered by another player this turn, he skips the encounter phase. If not, he begins by drawing an encounter card, play encounter cards to win or loose encounter. 
