@@ -1,1 +1,3 @@
-Welcome to the Card-project wiki!
+Game name ideas
+* Forlorn
+* Hopeless
