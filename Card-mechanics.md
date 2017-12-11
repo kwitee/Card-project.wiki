@@ -1,0 +1,11 @@
+* Reset: return to original value (traditionally 0). 
+* +X: gain +X points. 
+* Health: player's health resource, if he ever reaches zero, he loses the game. 
+* Learning: player's main resource for getting cards. 
+* Starvation: player's current starvation level. Every turn he takes that much starvation damage. 
+* Attack: player's current attack number, it's important in (encounters)[https://github.com/kwitee/Card-project/wiki/Encounters]. 
+* Discard: player trigger the discard effects and return the card to his deck. 
+* Destroy: the card is removed from the game. 
+* Draw: player draws a card from his deck, if there are not enough cards, he draws as many as he can. 
+* Take to hand/deck: player take a copy of card to his hand or deck. 
+* Combo: if a player played a card with this name before this phase, it executes additional effect. 
