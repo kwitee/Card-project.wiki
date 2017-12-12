@@ -1,5 +1,5 @@
 * Reset: return to original value (traditionally 0). 
-* +X: gain +X points. 
+* +X: gain +X points of something. 
 * Health: player's health resource, if he ever reaches zero, he loses the game. 
 * Learning: player's main resource for getting cards. 
 * Starvation: player's current starvation level. Every turn he takes that much starvation damage. 
