@@ -11,4 +11,4 @@
 * **Take to hand/deck**: player take a copy of card to his hand or deck. 
 * **Combo**: if a player played a card with this name before this phase, it executes additional effect. 
 * **Take X damage**: player takes X amount of damage. 
-* **Take starvation damage**: player takes damage equal to his current starvation level. This is different event than **Take X damage**. 
+* **Take starvation damage**: player takes damage equal to his current starvation level. **Doesn't trigger Take damage effect!**
