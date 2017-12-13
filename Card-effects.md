@@ -3,7 +3,7 @@ Card effects are working units of all cards. Everything that card do is via card
 * Instant
 * Aura
 ## Aura effects
-# Trigger
+### Trigger
 * Card draw
 * Card discard
 * Card played
