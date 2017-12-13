@@ -1,7 +1,7 @@
 * Reset: return to original value (traditionally 0). 
 * +X: gain +X points of something. 
 * Health: player's health resource, if he ever reaches zero, he loses the game. 
-* Learning: player's main resource for getting cards. 
+* Learning: player's main resource for getting cards (from [Learning pool](https://github.com/kwitee/Card-project/wiki/Learning%20Pool)). 
 * Starvation: player's current starvation level. Every turn he takes that much starvation damage. 
 * Attack: player's current attack number, it's important in [encounters](https://github.com/kwitee/Card-project/wiki/Encounters). 
 * Action: player's ability to play action cards. Action 1 means that player can play action cards with 0 or 1 cost. Action points are depleted after card is played. 
