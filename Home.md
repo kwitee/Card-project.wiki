@@ -1,3 +1,9 @@
-Game name ideas
+# Game name ideas
 * Forlorn
 * Hopeless
+
+# Game rules
+* [Keywords](https://github.com/kwitee/Card-project/wiki/Keywords)
+* [Basic game structure](https://github.com/kwitee/Card-project/wiki/Basic%20game%20structure)
+* [Encounters](https://github.com/kwitee/Card-project/wiki/Encounters)
+* [Learning pool](https://github.com/kwitee/Card-project/wiki/Learning%20pool)
