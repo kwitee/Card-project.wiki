@@ -13,7 +13,7 @@ The player with the first player token begins his turn and after him plays the p
 
 ## Turn phases
 1. Draw phase: all players draw 5 cards and gain starvation. 
-2. Action phase: the player gets one action point and can play action cards from his hand. He can also pay learning to learn cards (add them to his deck). The player can end the phase any time. Some actions cost action points. At the end of the phase, all players reset their action points. 
+2. Action phase: the player gets one action point and can play action cards from his hand. He can also pay Learning to learn cards (add them to his deck) from [Learning pool](https://github.com/kwitee/Card-project/wiki/Learning%20Pool). The player can end the phase any time. Some actions cost action points. At the end of the phase, all players reset their action points. 
 3. Encounter phase: if the player was encountered by another player this turn, he skips the encounter phase. If not, he begins by drawing an encounter card, play encounter cards to win or loose [encounter](https://github.com/kwitee/Card-project/wiki/Encounters). 
 4. Second action phase
 5. Clean up phase: all players discard their hand and reset learning. All players take starvation damage. First player passes first player token to the left. 
