@@ -1,5 +1,5 @@
 * **Reset**: return to original value (traditionally 0). 
-* **+X**: gain +X points of something. 
+* **+X**: gain +X points of a resource. 
 * **Health**: player's health resource, if he ever reaches zero, he loses the game. 
 * **Learning**: player's main resource for getting cards (from [Learning pool](https://github.com/kwitee/Card-project/wiki/Learning%20Pool)). 
 * **Starvation**: player's current starvation level. Every turn he takes that much starvation damage. 
