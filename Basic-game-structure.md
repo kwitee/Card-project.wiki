@@ -1,5 +1,5 @@
 # Game type
-This is a deck building game. Players build their deck to make it stronger. Every turn they draw number of cards and on the end of the turn they discard them. 
+This is a deck building game. Players build their deck to make it stronger. Every turn they draw number of cards and on the end of the turn they discard them. Game is primarily designed as a multiplayer game, but it could be played also as a single player experience. In this mode the main player drive would be score (how many turn did it take for him to lose). 
 
 # Goal of the game
 The goal of the game is to survives the longest. Every player starts with 30 health. When they reach 0, they are eliminated. The last surviving player is the winner. 
