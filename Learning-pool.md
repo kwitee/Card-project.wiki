@@ -1,0 +1,1 @@
+Learning pool is a game area in which the players can learn (add to deck) new cards. They pay the currency called Learning to buy cards. 
