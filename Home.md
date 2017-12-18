@@ -8,6 +8,7 @@
 * [Encounters](https://github.com/kwitee/Card-project/wiki/Encounters)
 * [Learning pool](https://github.com/kwitee/Card-project/wiki/Learning%20pool)
 * [Card effects](https://github.com/kwitee/Card-project/wiki/Card%20effects)
+* [Player cards](https://github.com/kwitee/Card-project/wiki/Player%20cards)
 ## Graphic design
 * [Artwork rules](https://github.com/kwitee/Card-project/wiki/Artwork%20rules)
 ## Other
