@@ -1,1 +1,1 @@
-Learning pool is a game area in which the players can learn (add to deck) new cards. They pay the currency called Learning to buy cards. 
+Learning pool is a game area in which the players can learn (add to deck) new cards. They pay the currency called Learning to buy cards. Every [player](https://github.com/kwitee/Card-project/wiki/Player) has his own Learning pool. 
