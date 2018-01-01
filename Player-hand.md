@@ -1,0 +1,1 @@
+Player hand is the collection of cards that the player holds and can play. Player hand size is limited to 10 cards. Cards in hand can be discarded (removed from hand to the deck), destroyed (removed from the game) or played (they are removed from hand after too). 
