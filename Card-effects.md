@@ -2,7 +2,11 @@ Card effects are working units of all cards. Everything that card do is via card
 # Types of card effects
 * Instant
 * Aura
+## Instant effects
+Types of instant effects: 
+* Add learning
 ## Aura effects
+Aura effects consists of trigger and instant effect. The instant effect executes after trigger is fired. 
 ### Trigger
 * Card draw
 * Card discard
