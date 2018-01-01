@@ -13,3 +13,4 @@ Aura effects consists of trigger and instant effect. The instant effect executes
 * Card draw
 * Card discard
 * Card played
+# Basic card effect learning cost scaling
